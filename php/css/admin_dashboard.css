@@ -1,0 +1,117 @@
+/* Estilo general del cuerpo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal */
+.container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Estilo del título principal */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Estilo de los encabezados de sección */
+h3 {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+/* Estilo de los formularios */
+form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Estilo de las etiquetas */
+label {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Estilo de los campos de entrada */
+input[type="number"], button {
+    padding: 10px;
+    margin-top: 5px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Estilo de la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Estilo de las filas de la tabla */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+    background-color: #ddd;
+}
+
+/* Estilo del gráfico */
+canvas {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Estilo de los mensajes */
+p {
+    color: #e74c3c;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Botón de salir */
+button[type="submit"] {
+    background-color: #e74c3c;
+    color: white;
+    width: auto;
+    margin-top: 20px;
+}
+
+button[type="submit"]:hover {
+    background-color: #c0392b;
+}
